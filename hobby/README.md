@@ -1,1 +1,1 @@
-# 제 취미는 OTT 보기입니다.
+# 제 취미는 OTT(Netflix, TVING) 보기입니다.
